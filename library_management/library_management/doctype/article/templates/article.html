@@ -1,0 +1,41 @@
+{% extends "templates/web.html" %}
+
+{% block page_content %}
+
+<div class="container my-5">
+
+    <div class="row">
+
+        <div class="col-md-3 text-center">
+            <img src="{{ image }}" alt="{{ title }}" class="img-fluid rounded" style="max-width: 100%; height: auto;">
+        </div>
+
+        <div class="col-md-9">
+
+            <h1 class="mb-2 mt-0">{{ title }}</h1>
+            <p class="text-muted mb-3">
+                By <strong>{{ author }}</strong>
+            </p>
+
+            {% if status == "Available" %}
+                <span class="badge badge-success mb-3">Available</span>
+            {% elif status == "Issued" %}
+                <span class="badge badge-danger mb-3">Issued</span>
+            {% endif %}
+
+            <div class="mt-3 mb-4">
+                <p><strong>Publisher:</strong> {{ publisher }}</p>
+                <p><strong>ISBN:</strong> {{ isbn }}</p>
+            </div>
+
+            <div class="mt-4" style="line-height: 1.6; font-size: 0.9rem;">
+                {{ description }}
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

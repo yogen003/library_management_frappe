@@ -1,0 +1,15 @@
+<!-- <div>
+	<a href="/{{ doc.route |e }}">{{ (doc.title or doc.name) |e }}</a>
+</div> -->
+<!-- this is a sample default list template -->
+
+<div class="py-8 row">
+	<div class="col-sm-1">
+		<img src="{{ doc.image }}" alt="{{ doc.name }}">
+	</div>
+	<div class="col">
+		<a class="font-size-lg" href="/{{ doc.route }}">{{ doc.name }}</a>
+		<p class="text-muted">By {{ doc.author }}</p>
+		<p class="text-muted">ISBN {{ doc.isbn}}</p>
+	</div>
+</div>
